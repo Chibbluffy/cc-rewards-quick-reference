@@ -1,11 +1,11 @@
 {
-  "version": "1.4",
-  "lastUpdated": "2026-08-02",
+  "version": "1.5",
+  "lastUpdated": "2026-09-02",
   "categories": [
     {
       "id": "dining",
       "name": "Dining & Restaurants",
-      "icon": "🍽️",
+      "icon": "\ud83c\udf7d\ufe0f",
       "aliases": [
         "restaurant",
         "food",
@@ -30,7 +30,7 @@
     {
       "id": "groceries",
       "name": "Groceries & Supermarkets",
-      "icon": "🛒",
+      "icon": "\ud83d\uded2",
       "aliases": [
         "grocery",
         "supermarket",
@@ -51,7 +51,7 @@
     {
       "id": "gas",
       "name": "Gas Stations",
-      "icon": "⛽",
+      "icon": "\u26fd",
       "aliases": [
         "fuel",
         "petrol",
@@ -67,13 +67,13 @@
       ],
       "notes": [
         "Many cards now include EV charging stations",
-        "Costco gas may not qualify — coded as warehouse club"
+        "Costco gas may not qualify \u2014 coded as warehouse club"
       ]
     },
     {
       "id": "travel",
       "name": "Travel (General)",
-      "icon": "✈️",
+      "icon": "\u2708\ufe0f",
       "aliases": [
         "vacation",
         "trip",
@@ -88,13 +88,13 @@
         "travel"
       ],
       "notes": [
-        "Definition varies widely by card — check if portal booking is required"
+        "Definition varies widely by card \u2014 check if portal booking is required"
       ]
     },
     {
       "id": "flights",
       "name": "Flights & Airlines",
-      "icon": "🛫",
+      "icon": "\ud83d\udeeb",
       "aliases": [
         "airline",
         "airfare",
@@ -114,7 +114,7 @@
     {
       "id": "hotels",
       "name": "Hotels & Lodging",
-      "icon": "🏨",
+      "icon": "\ud83c\udfe8",
       "aliases": [
         "hotel",
         "motel",
@@ -132,7 +132,7 @@
     {
       "id": "car-rentals",
       "name": "Car Rentals",
-      "icon": "🚗",
+      "icon": "\ud83d\ude97",
       "aliases": [
         "car rental",
         "enterprise",
@@ -147,7 +147,7 @@
     {
       "id": "streaming",
       "name": "Streaming Services",
-      "icon": "📺",
+      "icon": "\ud83d\udcfa",
       "aliases": [
         "netflix",
         "spotify",
@@ -171,7 +171,7 @@
     {
       "id": "online-shopping",
       "name": "Online Shopping",
-      "icon": "🛍️",
+      "icon": "\ud83d\udecd\ufe0f",
       "aliases": [
         "ecommerce",
         "internet shopping",
@@ -182,13 +182,13 @@
         "chewy"
       ],
       "notes": [
-        "Amazon usually listed separately — check both categories"
+        "Amazon usually listed separately \u2014 check both categories"
       ]
     },
     {
       "id": "amazon",
       "name": "Amazon",
-      "icon": "📦",
+      "icon": "\ud83d\udce6",
       "aliases": [
         "amazon.com",
         "prime",
@@ -203,7 +203,7 @@
     {
       "id": "wholesale-clubs",
       "name": "Wholesale Clubs",
-      "icon": "🏪",
+      "icon": "\ud83c\udfea",
       "aliases": [
         "costco",
         "sams club",
@@ -213,13 +213,13 @@
       ],
       "notes": [
         "Costco, Sam's Club, BJ's Wholesale",
-        "Often coded differently than grocery stores — most grocery bonuses won't apply here"
+        "Often coded differently than grocery stores \u2014 most grocery bonuses won't apply here"
       ]
     },
     {
       "id": "drugstores",
       "name": "Drugstores & Pharmacies",
-      "icon": "💊",
+      "icon": "\ud83d\udc8a",
       "aliases": [
         "pharmacy",
         "cvs",
@@ -235,7 +235,7 @@
     {
       "id": "home-improvement",
       "name": "Home Improvement",
-      "icon": "🔨",
+      "icon": "\ud83d\udd28",
       "aliases": [
         "hardware",
         "home depot",
@@ -252,7 +252,7 @@
     {
       "id": "entertainment",
       "name": "Entertainment",
-      "icon": "🎭",
+      "icon": "\ud83c\udfad",
       "aliases": [
         "movies",
         "concerts",
@@ -269,13 +269,13 @@
       ],
       "notes": [
         "Movies, concerts, sporting events, amusement parks",
-        "Definition varies — Capital One is very broad, others are narrow"
+        "Definition varies \u2014 Capital One is very broad, others are narrow"
       ]
     },
     {
       "id": "transit",
       "name": "Transit & Rideshare",
-      "icon": "🚌",
+      "icon": "\ud83d\ude8c",
       "aliases": [
         "uber",
         "lyft",
@@ -298,7 +298,7 @@
     {
       "id": "phone",
       "name": "Phone & Wireless",
-      "icon": "📱",
+      "icon": "\ud83d\udcf1",
       "aliases": [
         "cell phone",
         "wireless",
@@ -314,7 +314,7 @@
     {
       "id": "utilities",
       "name": "Utilities",
-      "icon": "💡",
+      "icon": "\ud83d\udca1",
       "aliases": [
         "electric",
         "water",
@@ -331,7 +331,7 @@
     {
       "id": "office-supplies",
       "name": "Office Supplies",
-      "icon": "📎",
+      "icon": "\ud83d\udcce",
       "aliases": [
         "staples",
         "office depot",
@@ -341,13 +341,13 @@
         "pens"
       ],
       "notes": [
-        "Staples, Office Depot, OfficeMax — primarily useful for business card holders"
+        "Staples, Office Depot, OfficeMax \u2014 primarily useful for business card holders"
       ]
     },
     {
       "id": "target",
       "name": "Target",
-      "icon": "🎯",
+      "icon": "\ud83c\udfaf",
       "aliases": [
         "target.com",
         "target store"
@@ -359,7 +359,7 @@
     {
       "id": "costco",
       "name": "Costco",
-      "icon": "🏬",
+      "icon": "\ud83c\udfec",
       "aliases": [
         "costco.com",
         "costco warehouse"
@@ -371,7 +371,7 @@
     {
       "id": "apple",
       "name": "Apple Purchases",
-      "icon": "🍎",
+      "icon": "\ud83c\udf4e",
       "aliases": [
         "apple store",
         "apple.com",
@@ -386,7 +386,7 @@
     {
       "id": "everything",
       "name": "Everything Else",
-      "icon": "💳",
+      "icon": "\ud83d\udcb3",
       "aliases": [
         "all",
         "other",
@@ -542,10 +542,10 @@
           "cap": null,
           "capPeriod": null,
           "notes": [
-            "Must book through Chase Travel℠ portal"
+            "Must book through Chase Travel\u2120 portal"
           ],
           "requiresPortal": true,
-          "portalName": "Chase Travel℠"
+          "portalName": "Chase Travel\u2120"
         },
         {
           "categoryId": "dining",
@@ -574,7 +574,7 @@
           "cap": null,
           "capPeriod": null,
           "notes": [
-            "⚠️ 3% foreign transaction fee — do not use internationally"
+            "\u26a0\ufe0f 3% foreign transaction fee \u2014 do not use internationally"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -617,10 +617,10 @@
           "cap": null,
           "capPeriod": null,
           "notes": [
-            "Must book through Chase Travel℠ portal"
+            "Must book through Chase Travel\u2120 portal"
           ],
           "requiresPortal": true,
-          "portalName": "Chase Travel℠"
+          "portalName": "Chase Travel\u2120"
         },
         {
           "categoryId": "dining",
@@ -649,7 +649,7 @@
           "cap": null,
           "capPeriod": null,
           "notes": [
-            "⚠️ 3% foreign transaction fee — do not use internationally"
+            "\u26a0\ufe0f 3% foreign transaction fee \u2014 do not use internationally"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -666,7 +666,7 @@
         "capPeriod": "quarter",
         "quarters": {
           "2026-Q1": {
-            "period": "Jan 1 – Mar 31, 2026",
+            "period": "Jan 1 \u2013 Mar 31, 2026",
             "startDate": "2026-01-01",
             "endDate": "2026-03-31",
             "activationDeadline": "2026-03-14",
@@ -681,7 +681,7 @@
             ]
           },
           "2026-Q2": {
-            "period": "Apr 1 – Jun 30, 2026",
+            "period": "Apr 1 \u2013 Jun 30, 2026",
             "startDate": "2026-04-01",
             "endDate": "2026-06-30",
             "activationDeadline": "2026-06-14",
@@ -693,13 +693,13 @@
             ],
             "displayCategories": [
               "Amazon",
-              "Chase Travel℠ (9% elevated)",
+              "Chase Travel\u2120 (9% elevated)",
               "Whole Foods Market",
               "Feeding America"
             ]
           },
           "2026-Q3": {
-            "period": "Jul 1 – Sep 30, 2026",
+            "period": "Jul 1 \u2013 Sep 30, 2026",
             "startDate": "2026-07-01",
             "endDate": "2026-09-30",
             "activationDeadline": "2026-09-14",
@@ -717,7 +717,7 @@
             ]
           },
           "2026-Q4": {
-            "period": "Oct 1 – Dec 31, 2026",
+            "period": "Oct 1 \u2013 Dec 31, 2026",
             "startDate": "2026-10-01",
             "endDate": "2026-12-31",
             "activationDeadline": "2026-12-14",
@@ -747,7 +747,7 @@
       "color": "#FF6600",
       "url": "https://www.discover.com/credit-cards/cash-back/it-card.html",
       "signupBonus": {
-        "description": "Cashback Match — all cash back earned in first 12 months automatically doubled",
+        "description": "Cashback Match \u2014 all cash back earned in first 12 months automatically doubled",
         "amount": null,
         "currency": "cashback-match",
         "spend": null,
@@ -779,7 +779,7 @@
         "capPeriod": "quarter",
         "quarters": {
           "2026-Q1": {
-            "period": "Jan 1 – Mar 31, 2026",
+            "period": "Jan 1 \u2013 Mar 31, 2026",
             "startDate": "2026-01-01",
             "endDate": "2026-03-31",
             "activationDeadline": "2026-03-31",
@@ -796,7 +796,7 @@
             ]
           },
           "2026-Q2": {
-            "period": "Apr 1 – Jun 30, 2026",
+            "period": "Apr 1 \u2013 Jun 30, 2026",
             "startDate": "2026-04-01",
             "endDate": "2026-06-30",
             "activationDeadline": "2026-06-30",
@@ -811,7 +811,7 @@
             ]
           },
           "2026-Q3": {
-            "period": "Jul 1 – Sep 30, 2026",
+            "period": "Jul 1 \u2013 Sep 30, 2026",
             "startDate": "2026-07-01",
             "endDate": "2026-09-30",
             "activationDeadline": "2026-09-30",
@@ -830,13 +830,21 @@
             ]
           },
           "2026-Q4": {
-            "period": "Oct 1 – Dec 31, 2026",
+            "period": "Oct 1 \u2013 Dec 31, 2026",
             "startDate": "2026-10-01",
             "endDate": "2026-12-31",
             "activationDeadline": "2026-12-31",
-            "announced": false,
-            "categoryIds": [],
-            "displayCategories": []
+            "announced": true,
+            "categoryIds": [
+              "entertainment",
+              "dining",
+              "utilities"
+            ],
+            "displayCategories": [
+              "Entertainment",
+              "Restaurants",
+              "Utilities"
+            ]
           }
         }
       },
@@ -844,7 +852,7 @@
       "activationRequired": false,
       "membershipRequired": false,
       "membershipDetails": null,
-      "lastUpdated": "2026-06-02",
+      "lastUpdated": "2026-09-02",
       "dataSource": "https://www.bankrate.com/credit-cards/cash-back/guide-to-discover-it-cash-back-bonus-categories/"
     },
     {
@@ -925,7 +933,7 @@
           "cap": null,
           "capPeriod": null,
           "notes": [
-            "Flights booked directly with airlines or on amextravel.com only — not through other OTAs"
+            "Flights booked directly with airlines or on amextravel.com only \u2014 not through other OTAs"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -998,7 +1006,7 @@
           "cap": null,
           "capPeriod": null,
           "notes": [
-            "Membership required — Redstone FCU (open to Huntsville, AL area and qualifying groups)"
+            "Membership required \u2014 Redstone FCU (open to Huntsville, AL area and qualifying groups)"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -1066,7 +1074,7 @@
           "capPeriod": null,
           "notes": [
             "1% when you buy + 1% when you pay the bill",
-            "⚠️ 3% foreign transaction fee"
+            "\u26a0\ufe0f 3% foreign transaction fee"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -1109,7 +1117,7 @@
           "cap": null,
           "capPeriod": null,
           "notes": [
-            "⚠️ 3% foreign transaction fee"
+            "\u26a0\ufe0f 3% foreign transaction fee"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -1120,7 +1128,7 @@
       "choiceCategory": {
         "type": "monthly",
         "selectionRequired": false,
-        "selectionDeadlineNote": "Automatically earns 5% on your highest eligible spend category each billing cycle — no selection needed.",
+        "selectionDeadlineNote": "Automatically earns 5% on your highest eligible spend category each billing cycle \u2014 no selection needed.",
         "rate": 5,
         "cap": 500,
         "capPeriod": "month",
@@ -1184,7 +1192,7 @@
           "cap": null,
           "capPeriod": null,
           "notes": [
-            "Only at Capital One Entertainment — tickets via the Capital One portal"
+            "Only at Capital One Entertainment \u2014 tickets via the Capital One portal"
           ],
           "requiresPortal": true,
           "portalName": "Capital One Entertainment"
@@ -1230,7 +1238,7 @@
           "cap": null,
           "capPeriod": null,
           "notes": [
-            "General entertainment (movies, sports, etc.) — not Capital One Entertainment portal"
+            "General entertainment (movies, sports, etc.) \u2014 not Capital One Entertainment portal"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -1428,7 +1436,7 @@
           "name": "$100 Hotel Credit",
           "amount": 100,
           "period": "annual",
-          "description": "$100 annual credit on hotel stays booked through Chase Travel℠"
+          "description": "$100 annual credit on hotel stays booked through Chase Travel\u2120"
         },
         {
           "name": "Global Entry / TSA PreCheck / NEXUS",
@@ -1445,10 +1453,10 @@
           "cap": null,
           "capPeriod": null,
           "notes": [
-            "Must book through Chase Travel℠ portal"
+            "Must book through Chase Travel\u2120 portal"
           ],
           "requiresPortal": true,
-          "portalName": "Chase Travel℠"
+          "portalName": "Chase Travel\u2120"
         },
         {
           "categoryId": "dining",
@@ -1517,7 +1525,7 @@
           "cap": null,
           "capPeriod": null,
           "notes": [
-            "All other travel purchases (airlines, hotels, etc.) not booked through Chase Travel℠"
+            "All other travel purchases (airlines, hotels, etc.) not booked through Chase Travel\u2120"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -1530,7 +1538,7 @@
           "capPeriod": null,
           "notes": [
             "No foreign transaction fee",
-            "Points worth 25% more through Chase Travel℠ (1.25 cpp)"
+            "Points worth 25% more through Chase Travel\u2120 (1.25 cpp)"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -1575,7 +1583,7 @@
           "name": "The Edit Hotel Credit",
           "amount": 500,
           "period": "annual",
-          "description": "Up to $500/year ($250 Jan–Jun, $250 Jul–Dec) for 2+ night hotel stays booked through The Edit by Chase Travel"
+          "description": "Up to $500/year ($250 Jan\u2013Jun, $250 Jul\u2013Dec) for 2+ night hotel stays booked through The Edit by Chase Travel"
         },
         {
           "name": "DoorDash Credit",
@@ -1592,10 +1600,10 @@
           "cap": null,
           "capPeriod": null,
           "notes": [
-            "All travel booked through Chase Travel℠"
+            "All travel booked through Chase Travel\u2120"
           ],
           "requiresPortal": true,
-          "portalName": "Chase Travel℠"
+          "portalName": "Chase Travel\u2120"
         },
         {
           "categoryId": "flights",
@@ -1641,7 +1649,7 @@
           "capPeriod": null,
           "notes": [
             "No foreign transaction fee",
-            "Points worth 50% more through Chase Travel℠ (1.5 cpp)"
+            "Points worth 50% more through Chase Travel\u2120 (1.5 cpp)"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -1858,7 +1866,7 @@
           "name": "Hotel Credit",
           "amount": 600,
           "period": "annual",
-          "description": "Up to $300 semi-annually ($600/year) in statement credits on prepaid Fine Hotels + Resorts® or The Hotel Collection bookings through American Express Travel®"
+          "description": "Up to $300 semi-annually ($600/year) in statement credits on prepaid Fine Hotels + Resorts\u00ae or The Hotel Collection bookings through American Express Travel\u00ae"
         },
         {
           "name": "Uber Cash",
@@ -1948,7 +1956,7 @@
           "capPeriod": null,
           "notes": [
             "No foreign transaction fee",
-            "Very high annual fee — value comes from credits and lounge access"
+            "Very high annual fee \u2014 value comes from credits and lounge access"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -2041,7 +2049,7 @@
           "capPeriod": null,
           "notes": [
             "No foreign transaction fee",
-            "Includes Priority Pass lounge access (guest visits: $35/person; authorized user lounge access: $125/year — effective Feb 1, 2026)"
+            "Includes Priority Pass lounge access (guest visits: $35/person; authorized user lounge access: $125/year \u2014 effective Feb 1, 2026)"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -2151,7 +2159,7 @@
           "cap": null,
           "capPeriod": null,
           "notes": [
-            "⚠️ 3% foreign transaction fee"
+            "\u26a0\ufe0f 3% foreign transaction fee"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -2426,7 +2434,7 @@
           "cap": 2500,
           "capPeriod": "quarter",
           "notes": [
-            "Grocery stores and wholesale clubs combined — $2,500/quarter cap"
+            "Grocery stores and wholesale clubs combined \u2014 $2,500/quarter cap"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -2438,7 +2446,7 @@
           "cap": 2500,
           "capPeriod": "quarter",
           "notes": [
-            "Combined with grocery — $2,500/quarter cap total"
+            "Combined with grocery \u2014 $2,500/quarter cap total"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -2450,7 +2458,7 @@
           "cap": null,
           "capPeriod": null,
           "notes": [
-            "⚠️ 3% foreign transaction fee",
+            "\u26a0\ufe0f 3% foreign transaction fee",
             "Preferred Rewards members earn up to 75% more (making rates 1.75%, 3.5%, 5.25%)"
           ],
           "requiresPortal": false,
@@ -2518,7 +2526,7 @@
           "cap": null,
           "capPeriod": null,
           "notes": [
-            "⚠️ 3% foreign transaction fee",
+            "\u26a0\ufe0f 3% foreign transaction fee",
             "Preferred Rewards Platinum Honors members earn 2.625%"
           ],
           "requiresPortal": false,
@@ -2556,7 +2564,7 @@
           "cap": null,
           "capPeriod": null,
           "notes": [
-            "Not on the 1st of the month (Rent Day — use card for rent that day instead to earn 1x on other purchases and 1x on rent)"
+            "Not on the 1st of the month (Rent Day \u2014 use card for rent that day instead to earn 1x on other purchases and 1x on rent)"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -2773,7 +2781,7 @@
           "cap": 7000,
           "capPeriod": "year",
           "notes": [
-            "US gas stations and EV charging — $7,000/year cap (then 1%)",
+            "US gas stations and EV charging \u2014 $7,000/year cap (then 1%)",
             "Includes Costco gas"
           ],
           "requiresPortal": false,
@@ -2880,10 +2888,23 @@
           "cap": null,
           "capPeriod": null,
           "notes": [
-            "Whole Foods Market only — with Prime membership"
+            "Whole Foods Market only \u2014 with Prime membership"
           ],
           "requiresPortal": false,
           "portalName": null
+        },
+        {
+          "categoryId": "travel",
+          "rate": 5,
+          "isMultiplier": false,
+          "cap": null,
+          "capPeriod": null,
+          "notes": [
+            "Chase Travel\u2120 portal purchases",
+            "Requires active Prime membership"
+          ],
+          "requiresPortal": true,
+          "portalName": "Chase Travel\u2120"
         },
         {
           "categoryId": "dining",
@@ -2892,6 +2913,18 @@
           "cap": null,
           "capPeriod": null,
           "notes": [],
+          "requiresPortal": false,
+          "portalName": null
+        },
+        {
+          "categoryId": "transit",
+          "rate": 2,
+          "isMultiplier": false,
+          "cap": null,
+          "capPeriod": null,
+          "notes": [
+            "Local transit and commuting including rideshare"
+          ],
           "requiresPortal": false,
           "portalName": null
         },
@@ -2935,7 +2968,7 @@
       "activationRequired": false,
       "membershipRequired": true,
       "membershipDetails": "Amazon Prime membership required ($139/year or $14.99/month).",
-      "lastUpdated": "2026-05-15",
+      "lastUpdated": "2026-09-02",
       "dataSource": "https://www.amazon.com/credit-card"
     },
     {
@@ -3205,7 +3238,7 @@
           "capPeriod": null,
           "notes": [
             "No foreign transaction fee",
-            "Navy Federal membership required — military/DoD/veteran/family"
+            "Navy Federal membership required \u2014 military/DoD/veteran/family"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -3216,7 +3249,7 @@
       "choiceCategory": null,
       "activationRequired": false,
       "membershipRequired": true,
-      "membershipDetails": "Navy Federal Credit Union membership required — open to active duty/retired military, DoD employees, veterans, and their families.",
+      "membershipDetails": "Navy Federal Credit Union membership required \u2014 open to active duty/retired military, DoD employees, veterans, and their families.",
       "lastUpdated": "2026-05-15",
       "dataSource": "https://www.navyfederal.org/loans-cards/credit-cards/more-rewards-american-express-credit-card.html"
     },
@@ -3281,7 +3314,7 @@
           "capPeriod": null,
           "notes": [
             "No foreign transaction fee",
-            "PenFed membership required — open to anyone with a $5 savings account"
+            "PenFed membership required \u2014 open to anyone with a $5 savings account"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -3292,7 +3325,7 @@
       "choiceCategory": null,
       "activationRequired": false,
       "membershipRequired": true,
-      "membershipDetails": "PenFed Credit Union membership required — open to anyone with a $5 savings deposit.",
+      "membershipDetails": "PenFed Credit Union membership required \u2014 open to anyone with a $5 savings deposit.",
       "lastUpdated": "2026-05-15",
       "dataSource": "https://www.penfed.org/credit-cards/platinum-rewards-visa-signature-card"
     },
@@ -3463,7 +3496,7 @@
           "cap": null,
           "capPeriod": null,
           "notes": [
-            "⚠️ 3% foreign transaction fee"
+            "\u26a0\ufe0f 3% foreign transaction fee"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -3525,7 +3558,7 @@
           "cap": 6000,
           "capPeriod": "year",
           "notes": [
-            "Gas stations — $6,000/year cap combined with grocery and dining"
+            "Gas stations \u2014 $6,000/year cap combined with grocery and dining"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -3537,7 +3570,7 @@
           "cap": 6000,
           "capPeriod": "year",
           "notes": [
-            "Grocery stores — $6,000/year cap combined with gas and dining"
+            "Grocery stores \u2014 $6,000/year cap combined with gas and dining"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -3549,7 +3582,7 @@
           "cap": 6000,
           "capPeriod": "year",
           "notes": [
-            "Restaurants — $6,000/year cap combined with gas and groceries"
+            "Restaurants \u2014 $6,000/year cap combined with gas and groceries"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -3702,7 +3735,7 @@
           "cap": 25000,
           "capPeriod": "year",
           "notes": [
-            "US office supply stores — $25,000/year combined cap with phone/internet/cable/streaming"
+            "US office supply stores \u2014 $25,000/year combined cap with phone/internet/cable/streaming"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -3714,7 +3747,7 @@
           "cap": 25000,
           "capPeriod": "year",
           "notes": [
-            "US cellular/landline/cable/internet services — $25,000/year combined cap"
+            "US cellular/landline/cable/internet services \u2014 $25,000/year combined cap"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -3750,8 +3783,8 @@
           "cap": null,
           "capPeriod": null,
           "notes": [
-            "Business card — requires business entity or self-employment",
-            "⚠️ 3% foreign transaction fee"
+            "Business card \u2014 requires business entity or self-employment",
+            "\u26a0\ufe0f 3% foreign transaction fee"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -3762,7 +3795,7 @@
       "choiceCategory": null,
       "activationRequired": false,
       "membershipRequired": false,
-      "membershipDetails": "Business credit card — requires business entity or can be applied for as a sole proprietor/freelancer.",
+      "membershipDetails": "Business credit card \u2014 requires business entity or can be applied for as a sole proprietor/freelancer.",
       "lastUpdated": "2026-05-15",
       "dataSource": "https://creditcards.chase.com/business-credit-cards/ink/cash"
     },
@@ -3809,7 +3842,7 @@
           "cap": null,
           "capPeriod": null,
           "notes": [
-            "Business card — requires business entity or self-employment"
+            "Business card \u2014 requires business entity or self-employment"
           ],
           "requiresPortal": false,
           "portalName": null
@@ -3820,7 +3853,7 @@
       "choiceCategory": null,
       "activationRequired": false,
       "membershipRequired": false,
-      "membershipDetails": "Business credit card — requires business entity or can be applied for as a sole proprietor/freelancer.",
+      "membershipDetails": "Business credit card \u2014 requires business entity or can be applied for as a sole proprietor/freelancer.",
       "lastUpdated": "2026-05-15",
       "dataSource": "https://www.americanexpress.com/us/credit-cards/card/business-gold/"
     }
