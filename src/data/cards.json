@@ -1,6 +1,6 @@
 {
-  "version": "1.4",
-  "lastUpdated": "2026-08-02",
+  "version": "1.5",
+  "lastUpdated": "2026-12-02",
   "categories": [
     {
       "id": "dining",
@@ -597,7 +597,7 @@
       "type": "cashback",
       "annualFee": 0,
       "effectiveAnnualFee": null,
-      "foreignTransactionFee": 3,
+      "foreignTransactionFee": 0,
       "rewardsCurrency": "chase-ur",
       "color": "#1A1F71",
       "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
@@ -648,9 +648,7 @@
           "isMultiplier": true,
           "cap": null,
           "capPeriod": null,
-          "notes": [
-            "⚠️ 3% foreign transaction fee — do not use internationally"
-          ],
+          "notes": [],
           "requiresPortal": false,
           "portalName": null
         }
@@ -721,6 +719,46 @@
             "startDate": "2026-10-01",
             "endDate": "2026-12-31",
             "activationDeadline": "2026-12-14",
+            "announced": true,
+            "categoryIds": [
+              "groceries",
+              "dining"
+            ],
+            "displayCategories": [
+              "Grocery Stores (excl. Walmart & Target)",
+              "Dining (7% elevated)",
+              "American Red Cross"
+            ]
+          },
+          "2027-Q1": {
+            "period": "Jan 1 – Mar 31, 2027",
+            "startDate": "2027-01-01",
+            "endDate": "2027-03-31",
+            "activationDeadline": "2027-03-14",
+            "announced": true,
+            "categoryIds": [
+              "groceries",
+              "streaming"
+            ],
+            "displayCategories": [
+              "Grocery Stores (excl. Walmart & Target)",
+              "Top Streaming Services"
+            ]
+          },
+          "2027-Q2": {
+            "period": "Apr 1 – Jun 30, 2027",
+            "startDate": "2027-04-01",
+            "endDate": "2027-06-30",
+            "activationDeadline": "2027-06-14",
+            "announced": false,
+            "categoryIds": [],
+            "displayCategories": []
+          },
+          "2027-Q3": {
+            "period": "Jul 1 – Sep 30, 2027",
+            "startDate": "2027-07-01",
+            "endDate": "2027-09-30",
+            "activationDeadline": "2027-09-14",
             "announced": false,
             "categoryIds": [],
             "displayCategories": []
@@ -731,8 +769,8 @@
       "activationRequired": false,
       "membershipRequired": false,
       "membershipDetails": null,
-      "lastUpdated": "2026-08-02",
-      "dataSource": "https://media.chase.com/news/chase-freedom-2026-q3-categories"
+      "lastUpdated": "2026-12-02",
+      "dataSource": "https://media.chase.com/news/chase-freedom-2026-q4-categories"
     },
     {
       "id": "discover-it",
@@ -834,6 +872,41 @@
             "startDate": "2026-10-01",
             "endDate": "2026-12-31",
             "activationDeadline": "2026-12-31",
+            "announced": true,
+            "categoryIds": [
+              "entertainment",
+              "dining",
+              "utilities"
+            ],
+            "displayCategories": [
+              "Entertainment",
+              "Restaurants",
+              "Utilities"
+            ]
+          },
+          "2027-Q1": {
+            "period": "Jan 1 – Mar 31, 2027",
+            "startDate": "2027-01-01",
+            "endDate": "2027-03-31",
+            "activationDeadline": "2027-03-31",
+            "announced": false,
+            "categoryIds": [],
+            "displayCategories": []
+          },
+          "2027-Q2": {
+            "period": "Apr 1 – Jun 30, 2027",
+            "startDate": "2027-04-01",
+            "endDate": "2027-06-30",
+            "activationDeadline": "2027-06-30",
+            "announced": false,
+            "categoryIds": [],
+            "displayCategories": []
+          },
+          "2027-Q3": {
+            "period": "Jul 1 – Sep 30, 2027",
+            "startDate": "2027-07-01",
+            "endDate": "2027-09-30",
+            "activationDeadline": "2027-09-30",
             "announced": false,
             "categoryIds": [],
             "displayCategories": []
@@ -844,8 +917,8 @@
       "activationRequired": false,
       "membershipRequired": false,
       "membershipDetails": null,
-      "lastUpdated": "2026-06-02",
-      "dataSource": "https://www.bankrate.com/credit-cards/cash-back/guide-to-discover-it-cash-back-bonus-categories/"
+      "lastUpdated": "2026-12-02",
+      "dataSource": "https://www.nerdwallet.com/credit-cards/news/discover-bonus-categories-q4-2026"
     },
     {
       "id": "amex-gold",
